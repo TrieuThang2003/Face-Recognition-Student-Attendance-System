@@ -1,0 +1,88 @@
+# 📱 HƯỚNG DẪN CHẠY CHƯƠNG TRÌNH
+
+## ✅ Thông tin
+- **Tên chương trình**: Hệ thống Điểm Danh Nhận Diện Khuôn Mặt
+- **Phiên bản**: 2025
+- **Loại**: Ứng dụng Desktop (Windows)
+
+---
+
+## 🚀 Cách Chạy
+
+### Cách 1: Đơn giản (Khuyên dùng)
+**Chỉ cần double-click vào file `DiemDanh.exe`** 👈
+
+Ứng dụng sẽ tự động khởi động, không cần cài đặt gì thêm.
+
+### Cách 2: Chạy từ Command Prompt
+```cmd
+cd dist
+DiemDanh.exe
+```
+
+---
+
+## 📁 Cấu trúc Thư Mục
+
+```
+dist/
+├── DiemDanh.exe                      ← File ứng dụng chính (double-click để chạy)
+├── haarcascade_frontalface_default.xml  ← Model nhận diện khuôn mặt
+├── id_map.json                       ← Bản đồ ID sinh viên
+├── Models/
+│   └── Trainner.yml                  ← Model training đã lưu
+├── Dataset/
+│   └── [Ảnh training của sinh viên]
+└── Proof/
+    └── [Ảnh bằng chứng điểm danh]
+```
+
+---
+
+## ⚙️ Yêu cầu Hệ Thống
+
+✅ **Windows 7 trở lên**  
+✅ **Webcam (để điểm danh)**  
+✅ **RAM: 4GB+ (khuyên dùng 8GB+)**  
+✅ **Internet (để phát âm thanh hướng dẫn, không bắt buộc)**
+
+---
+
+## 🎯 Chức Năng Chính
+
+1. **Đăng Ký Sinh Viên** → Chụp ảnh khuôn mặt (setup lần đầu)
+2. **Điểm Danh** → Quét khuôn mặt để điểm danh
+3. **Xem Lịch Sử** → Kiểm tra điểm danh trong ngày
+4. **Xuất Excel** → Xuất kết quả điểm danh
+
+---
+
+## 🔐 Tài Khoản Mặc Định
+
+**Người quản trị (Admin)**
+- Username: `admin`
+- Password: `admin123`
+
+---
+
+## 🐛 Nếu Gặp Lỗi
+
+### Lỗi: "Không tìm thấy webcam"
+- Kiểm tra webcam đã kết nối chưa
+- Cho phép ứng dụng truy cập camera (Windows Security)
+
+### Lỗi: "File Database không tìm thấy"
+- Hãy để file trong cùng thư mục `dist/`
+- Đừng di chuyển hoặc xóa `Models/`, `Dataset/`
+
+### App chạy chậm
+- Tắt các ứng dụng khác
+- Đảm bảo RAM đủ
+
+---
+
+## 📞 Hỗ Trợ
+
+Chi tiết dự án xem trong **README.md** của project.
+
+**Phiên bản**: 2025 | **Cập nhật**: 03/04/2026
